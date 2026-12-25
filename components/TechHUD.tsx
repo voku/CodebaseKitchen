@@ -14,9 +14,9 @@ import {
   Triangle, 
   FileCode, 
   Globe,
-  Github,
   ClipboardList
 } from 'lucide-react';
+import { Github } from './BrandIcons';
 
 interface TechHUDProps {
   gameState: GameState;
